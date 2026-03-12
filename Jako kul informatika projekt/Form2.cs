@@ -19,14 +19,14 @@ namespace Jako_kul_informatika_projekt
 
         private void button1_Click(object sender, EventArgs e)
         {
-            string zapis = txtBox1.Text + ";" + txtBox2.Text + ";" + txtBox3.Text + ";" + txtBox4.Text + ";" + numericUpDown1.Value.ToString() + ";" + dateTimePicker1.Text + ";" + checkBox1.Text + ";" + checkBox2.Text;
+            string zapis = textBox1.Text + ";" + textBox2.Text + ";" + textBox3.Text + ";" + textBox4.Text + ";" + numericUpDown1.Value.ToString() + ";" + dateTimePicker1.Text + ";" + checkBox1.Text + ";" + checkBox2.Text;
             Admin.SaveBook(zapis);
             textBox1.Text = "";
             textBox2.Text = "";
             textBox3.Text = "";
             textBox4.Text = "";
                numericUpDown1.Value = 0;
-               dateTimePicker1.text = "";
+               dateTimePicker1.Text = "";
             checkBox1.Checked = false;
             checkBox2.Checked = false;
 
@@ -50,6 +50,16 @@ namespace Jako_kul_informatika_projekt
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Load
         }
     }
 }

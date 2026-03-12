@@ -16,5 +16,10 @@ namespace Jako_kul_informatika_projekt
         {
             InitializeComponent();
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
