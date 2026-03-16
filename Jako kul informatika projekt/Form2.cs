@@ -19,7 +19,7 @@ namespace Jako_kul_informatika_projekt
 
         private void button1_Click(object sender, EventArgs e)
         {
-            string zapis = textBox1.Text + ";" + textBox2.Text + ";" + textBox3.Text + ";" + textBox4.Text + ";" + numericUpDown1.Value.ToString() + ";" + dateTimePicker1.Text + ";" + checkBox1.Text + ";" + checkBox2.Text;
+            string zapis = textBox1.Text + "C" + textBox2.Text + ";" + textBox3.Text + ";" + textBox4.Text + ";" + numericUpDown1.Value.ToString() + ";" + dateTimePicker1.Text + ";" + checkBox1.Text + ";" + checkBox2.Text;
             Admin.SaveBook(zapis);
             textBox1.Text = "";
             textBox2.Text = "";
@@ -59,7 +59,19 @@ namespace Jako_kul_informatika_projekt
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            pictureBox1.Load
+            
+        }
+
+        private PictureBox GetPictureBox1()
+        {
+            return pictureBox1;
+        }
+
+        private void button2_Click(object sender, EventArgs e, PictureBox pictureBox1)
+        {
+            openFileDialog1.ShowDialog();
+            string slika = openFileDialog1.FileName;
+            pictureBox1.Load(slika);
         }
     }
 }
