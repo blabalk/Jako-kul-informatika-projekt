@@ -19,16 +19,47 @@ namespace Jako_kul_informatika_projekt
 
         private void button1_Click(object sender, EventArgs e)
         {
-            string zapis = textBox1.Text + "C" + textBox2.Text + ";" + textBox3.Text + ";" + textBox4.Text + ";" + numericUpDown1.Value.ToString() + ";" + dateTimePicker1.Text + ";" + checkBox1.Text + ";" + checkBox2.Text;
-            Admin.SaveBook(zapis);
-            textBox1.Text = "";
-            textBox2.Text = "";
-            textBox3.Text = "";
-            textBox4.Text = "";
-               numericUpDown1.Value = 0;
-               dateTimePicker1.Text = "";
+            openFileDialog1.ShowDialog();
+            string slika = openFileDialog1.FileName;
+            string spol = "";
+            string kastriran = "";
+            if (checkBox2.Checked == true)
+            {
+                kastriran = "kastriran";
+            }
+            else
+            {
+                kastriran = "nekastriran";
+            }
+            string cijepljen = "";
+            if (checkBox1.Checked == true)
+            {
+                cijepljen = "cijepljen";
+            }
+            else
+            {
+                cijepljen = "necijepljen";
+            }
+            if (radioButton1.Checked == true)
+            {
+                spol = "musko";
+            }
+            else
+            {
+                spol = "zensko";
+            }
+            string s = textBox1.Text + "|" + textBox2.Text + "|" + textBox3.Text + "|" + spol + "|" + numericUpDown1.Text + "|" + dateTimePicker1.Text + "|" + cijepljen + "|" + kastriran + "|" + textBox4.Text + "|" + slika;
+            Admin.SaveBook(s);
+            textBox1.Clear();
+            textBox2.Clear();
+            textBox3.Clear();
+            radioButton1.Checked = false;
+            radioButton2.Checked = false;
+            numericUpDown1.Value = 0;
+            dateTimePicker1.Value = DateTime.Now;
             checkBox1.Checked = false;
             checkBox2.Checked = false;
+            textBox4.Clear();
 
         }
 
@@ -59,7 +90,9 @@ namespace Jako_kul_informatika_projekt
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            
+            openFileDialog1.ShowDialog();
+            string slika = openFileDialog1.FileName;
+            pictureBox1.Load(slika);
         }
 
         private PictureBox GetPictureBox1()
@@ -72,6 +105,31 @@ namespace Jako_kul_informatika_projekt
             openFileDialog1.ShowDialog();
             string slika = openFileDialog1.FileName;
             pictureBox1.Load(slika);
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void checkBox2_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void radioButton1_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void numericUpDown1_ValueChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

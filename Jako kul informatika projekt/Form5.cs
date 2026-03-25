@@ -16,10 +16,43 @@ namespace Jako_kul_informatika_projekt
         {
             InitializeComponent();
         }
+        int i = 0;
+        
+        private void Form5_Load(object sender, EventArgs e)
+        {
+            List<string> lista = Admin.Pretrazi();
+            foreach (string s in lista)
+            {
+                listBox1.Items.Add(s.Replace("|", " "));
+
+            }
+        }
+        private void Nasezivotinje_DoubleClick(object sender, EventArgs e)
+        {
+            i = listBox1.SelectedIndex;
+
+        }
 
         private void button2_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            listBox1.Items.RemoveAt(i);
+            string zapis = textBox1.Text + "|" + textBox2 + "|" + textBox3.Text;
+            Admin.UnosUdomitelja(zapis);
         }
     }
 }

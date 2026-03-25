@@ -95,6 +95,7 @@
             this.textBox2.Name = "textBox2";
             this.textBox2.Size = new System.Drawing.Size(100, 20);
             this.textBox2.TabIndex = 4;
+            this.textBox2.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
             // 
             // textBox3
             // 
@@ -113,6 +114,7 @@
             this.radioButton1.TabStop = true;
             this.radioButton1.Text = "Muško";
             this.radioButton1.UseVisualStyleBackColor = true;
+            this.radioButton1.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
             // 
             // radioButton2
             // 
@@ -131,6 +133,7 @@
             this.numericUpDown1.Name = "numericUpDown1";
             this.numericUpDown1.Size = new System.Drawing.Size(120, 20);
             this.numericUpDown1.TabIndex = 8;
+            this.numericUpDown1.ValueChanged += new System.EventHandler(this.numericUpDown1_ValueChanged);
             // 
             // label4
             // 
@@ -172,12 +175,13 @@
             // checkBox2
             // 
             this.checkBox2.AutoSize = true;
-            this.checkBox2.Location = new System.Drawing.Point(37, 335);
+            this.checkBox2.Location = new System.Drawing.Point(146, 312);
             this.checkBox2.Name = "checkBox2";
             this.checkBox2.Size = new System.Drawing.Size(67, 17);
             this.checkBox2.TabIndex = 13;
             this.checkBox2.Text = "Kastriran";
             this.checkBox2.UseVisualStyleBackColor = true;
+            this.checkBox2.CheckedChanged += new System.EventHandler(this.checkBox2_CheckedChanged);
             // 
             // label6
             // 
@@ -197,10 +201,10 @@
             // 
             // button1
             // 
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 110.25F);
-            this.button1.Location = new System.Drawing.Point(243, 16);
+            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 60.25F);
+            this.button1.Location = new System.Drawing.Point(415, 408);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(554, 234);
+            this.button1.Size = new System.Drawing.Size(327, 105);
             this.button1.TabIndex = 16;
             this.button1.Text = "Spremi";
             this.button1.UseVisualStyleBackColor = true;
@@ -217,19 +221,19 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(37, 423);
+            this.pictureBox1.Location = new System.Drawing.Point(352, 12);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(100, 50);
+            this.pictureBox1.Size = new System.Drawing.Size(436, 224);
             this.pictureBox1.TabIndex = 17;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
             // button2
             // 
-            this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 120.25F);
-            this.button2.Location = new System.Drawing.Point(343, 256);
+            this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 60.25F);
+            this.button2.Location = new System.Drawing.Point(415, 277);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(454, 217);
+            this.button2.Size = new System.Drawing.Size(327, 106);
             this.button2.TabIndex = 18;
             this.button2.Text = "Slika";
             this.button2.UseVisualStyleBackColor = true;
@@ -237,9 +241,9 @@
             // 
             // button3
             // 
-            this.button3.Location = new System.Drawing.Point(204, 423);
+            this.button3.Location = new System.Drawing.Point(37, 408);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(97, 57);
+            this.button3.Size = new System.Drawing.Size(95, 54);
             this.button3.TabIndex = 19;
             this.button3.Text = "Zatvori";
             this.button3.UseVisualStyleBackColor = true;
