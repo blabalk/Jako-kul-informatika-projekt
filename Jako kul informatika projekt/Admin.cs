@@ -16,7 +16,7 @@ namespace Jako_kul_informatika_projekt
                 sw.WriteLine(s);
                 sw.Close();
             }
-        public static List<string> Pretrazi()
+        public static List<string> Ucitaj()
         {
             List<string> books = new List<string>();
             StreamReader sr = new StreamReader("books.txt");
@@ -32,7 +32,7 @@ namespace Jako_kul_informatika_projekt
         public static List<string> Vrste()
         {
             List<string> books = new List<string>();
-            StreamReader sr = new StreamReader("azil.txt");
+            StreamReader sr = new StreamReader("books.txt");
             string linija = sr.ReadLine();
             while (linija != null)
             {
@@ -48,7 +48,7 @@ namespace Jako_kul_informatika_projekt
         public static List<string> PronadiPoVrsti(string kriterij)
         {
             List<string> books = new List<string>();
-            StreamReader sr = new StreamReader("azil.txt");
+            StreamReader sr = new StreamReader("books.txt");
             string linija = sr.ReadLine();
             while (linija != null)
             {
@@ -75,22 +75,22 @@ namespace Jako_kul_informatika_projekt
 
         public static List<string> UcitajUdomitelje()
         {
-            List<string> books = new List<string>();
+            List<string> s = new List<string>();
             StreamReader sr = new StreamReader("udomitelji.txt");
             string linija = sr.ReadLine();
             while (linija != null)
             {
-                books.Add(linija);
+                s.Add(linija);
                 linija = sr.ReadLine();
             }
             sr.Close();
-            return books;
+            return s;
         }
 
         public static double ProsjecnaDob()
         {
             List<string> books = new List<string>();
-            StreamReader sr = new StreamReader("azil.txt");
+            StreamReader sr = new StreamReader("books.txt");
             string linija = sr.ReadLine();
             int brojac = 0;
             int suma = 0;

@@ -25,27 +25,33 @@ namespace Jako_kul_informatika_projekt
         {
             this.Close();
         }
-
-        private void button1_Click(object sender, EventArgs e)
+        private void button3_Click(object sender, EventArgs e)
         {
-            comboBox1.Items.Clear();
+            listBox1.Items.Clear();
             string kriterij = comboBox1.SelectedItem.ToString();
             List<string> vrste = Admin.PronadiPoVrsti(kriterij);
             foreach (string vrsta in vrste)
             {
-                listBox1.Items.Add(vrsta.Replace("|", " "));
+                listBox1.Items.Add(vrsta.Replace('|', ' '));
 
             }
         }
 
-        private void button3_Click(object sender, EventArgs e)
+
+
+
+        private void button1_Click(object sender, EventArgs e)
         {
             listBox1.Items.Clear();
-            List<string> lista = Admin.Pretrazi();
+            List<string> lista = Admin.Ucitaj();
             foreach (string linija in lista)
             {
-                listBox1.Items.Add(linija.Replace("|", " "));
+                listBox1.Items.Add(linija.Replace('|', ' '));
             }
+
+
         }
+
+       
     }
 }

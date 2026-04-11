@@ -25,7 +25,7 @@ namespace Jako_kul_informatika_projekt
         }
         private void Form3_Load(object sender, EventArgs e)
         {
-            List<string> books = Admin.UcitajUdomitelje();
+            List<string> books = Admin.Ucitaj();
             foreach (string linija in books)
             {
                 listBox1.Items.Add(linija.Replace("|", " "));
@@ -46,7 +46,7 @@ namespace Jako_kul_informatika_projekt
         private void button2_Click(object sender, EventArgs e)
         {
 
-            List<string> books = Admin.UcitajUdomitelje();
+            List<string> books = Admin.Ucitaj();
             i--;
             if (i >= 0)
             {
@@ -93,7 +93,7 @@ namespace Jako_kul_informatika_projekt
 
         private void button3_Click(object sender, EventArgs e)
         {
-            List<string> lista = Admin.UcitajUdomitelje();
+            List<string> lista = Admin.Ucitaj();
             i++;
             if (i < lista.Count)
             {
@@ -125,6 +125,11 @@ namespace Jako_kul_informatika_projekt
                 pictureBox1.Load(prvi[9]);
 
             }
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

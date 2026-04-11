@@ -19,8 +19,9 @@ namespace Jako_kul_informatika_projekt
 
         private void button1_Click(object sender, EventArgs e)
         {
-            openFileDialog1.ShowDialog();
+            
             string slika = openFileDialog1.FileName;
+            
             string spol = "";
             string kastriran = "";
             if (checkBox2.Checked == true)
@@ -60,6 +61,7 @@ namespace Jako_kul_informatika_projekt
             checkBox1.Checked = false;
             checkBox2.Checked = false;
             textBox4.Clear();
+            pictureBox1.Image = null;
 
         }
 
@@ -100,16 +102,13 @@ namespace Jako_kul_informatika_projekt
             return pictureBox1;
         }
 
-        private void button2_Click(object sender, EventArgs e, PictureBox pictureBox1)
+     
+
+        private void button2_Click(object sender, EventArgs e)
         {
             openFileDialog1.ShowDialog();
             string slika = openFileDialog1.FileName;
             pictureBox1.Load(slika);
-        }
-
-        private void button2_Click(object sender, EventArgs e)
-        {
-
         }
 
         private void checkBox2_CheckedChanged(object sender, EventArgs e)
@@ -128,6 +127,11 @@ namespace Jako_kul_informatika_projekt
         }
 
         private void numericUpDown1_ValueChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox4_TextChanged(object sender, EventArgs e)
         {
 
         }

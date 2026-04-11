@@ -18,7 +18,7 @@ namespace Jako_kul_informatika_projekt
         }
         private void Form6_Load(object sender, EventArgs e)
         {
-            List<string> lista = Admin.Pretrazi();
+            List<string> lista = Admin.Ucitaj();
             int brojac = 0;
             foreach (string s in lista)
             {

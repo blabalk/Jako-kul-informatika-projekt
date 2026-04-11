@@ -55,5 +55,10 @@ namespace Jako_kul_informatika_projekt
             Form4 form4 = new Form4();
             form4.ShowDialog();
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

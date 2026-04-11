@@ -20,19 +20,13 @@ namespace Jako_kul_informatika_projekt
         
         private void Form5_Load(object sender, EventArgs e)
         {
-            List<string> lista = Admin.Pretrazi();
+            List<string> lista = Admin.Ucitaj();
             foreach (string s in lista)
             {
                 listBox1.Items.Add(s.Replace("|", " "));
 
             }
         }
-        private void Nasezivotinje_DoubleClick(object sender, EventArgs e)
-        {
-            i = listBox1.SelectedIndex;
-
-        }
-
         private void button2_Click(object sender, EventArgs e)
         {
             this.Close();
@@ -51,8 +45,13 @@ namespace Jako_kul_informatika_projekt
         private void button1_Click(object sender, EventArgs e)
         {
             listBox1.Items.RemoveAt(i);
-            string zapis = textBox1.Text + "|" + textBox2 + "|" + textBox3.Text;
+            string zapis = textBox1.Text + "|" + textBox2.Text + "|" + textBox3.Text;
             Admin.UnosUdomitelja(zapis);
+        }
+
+        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            i = listBox1.SelectedIndex;
         }
     }
 }
